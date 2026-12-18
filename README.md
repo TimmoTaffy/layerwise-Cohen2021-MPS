@@ -1,3 +1,7 @@
+# Edge of Stability experiments on Apple Silicon
+
+For this course project, I adapted the PyTorch code from [Cohen et al. (2021)](https://openreview.net/forum?id=jh-rTtvkGeM) to run on Apple Silicon via MPS and added plots comparing training loss and Hessian sharpness across learning rates. I ran full-batch gradient descent on a fully connected tanh network using a 5,000-example subset of CIFAR-10, with both cross-entropy and squared loss. The resulting plots are in [`my_figures/`](my_figures/).
+
 ## Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability
 
 This repository contains source code for the ICLR 2021 paper [Gradient Descent on Neural Networks Typically Occurs
